@@ -123,7 +123,7 @@ The Events section provides a compact list of upcoming appearances with:
 - City
 - Performance time
 
-Each listing stays deliberately simple so visitors can scan where the act is playing without leaving the one-page experience.
+Each listing stays deliberately simple so visitors can scan where the act is playing without leaving the one-page experience. The listings are editable content in `src/app/components/events/events.component.ts` and carry no year, so they should be refreshed before being treated as confirmed upcoming dates.
 
 A **Request a Booking** CTA connects the events section directly to the enquiry form.
 
@@ -301,6 +301,10 @@ the-mitch-and-joe-show/
 
 ## Scope
 
-The Mitch & Joe Show is a portfolio-scale front-end entertainment website. Its focus is presentation, responsive layout, booking UX, component architecture, and GitHub Pages deployment. It does not currently include a booking database, payment processing, calendar synchronization, or server-side form delivery.
+The Mitch & Joe Show is a portfolio-scale front-end entertainment website. Its focus is presentation, responsive layout, booking UX, component architecture, and GitHub Pages deployment. It does not currently include a booking database, payment processing, calendar synchronization, or server-side form delivery. The form itself is labelled on the page as a demo that does not send, with the performers' phone numbers and email addresses as the working contact routes.
+
+## Licence
+
+No licence file is included, so no licence to reuse this code is granted.
 
 Potential production extensions include email delivery for booking enquiries, spam protection, analytics, a CMS-backed event calendar, editable set lists, embedded audio/video, and availability management.
